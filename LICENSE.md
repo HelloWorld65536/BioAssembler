@@ -19,4 +19,4 @@ Terms & Conditions:
 
 3. The source code of the licensed software must be free to anyone do anything with it and also be licensed by the BioAssembler Public License
 
-4. All the data made by running the licensed software must be licensed by the BioAssembler Public License, if it enough original and was not already copyrighted (originality must be validated by the court)
+4. All the data made by running the licensed software must be licensed by the BioAssembler Public License, if it enough original and was not already copyrighted (originality may be validated by the competent authority for the legal confirmation)
